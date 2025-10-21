@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO-DO LIST APP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <!-- HEADER -->
+     <header>
+        <h1 class="title">TO-DO LIST APP</h1>
+     </header>
+
+    <!-- Profile & Time -->
+     <section class="profile-time">
+        <div class="profile">
+            <h2>Sean Lucky Khosasih</h2>
+            <p>Project Manager</p>
+        </div>
+        <div class="time" id="currentTime"></div>
+     </section>
+    
+    <!-- Input Section -->
+     <section class="input-section">
+        <h2>Please Input your Task Below:</h2>
+        <textarea name="input-todo" id="input-todo" placeholder="Please Input your task here!"></textarea>
+        <div class="form-input">
+            <div class="form-priority">
+                <label for="priority">PRIORITY LEVEL</label>
+                <select name="priority" id="priority">
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">high</option>
+                </select>
+            </div>
+            <div class="form-deadline">
+                <label for="deadline">SET DEADLINE</label>
+                <input type="date" id="deadline">
+            </div>
+        </div>
+        <button class="submit" type="submit" id="submit-button">Submit Task</button>
+     </section>
+
+    <!-- TO-DO & DONE Section -->
+     <main>
+        <div class="task-list-container">
+            <div class="todo-column" id="todo-column">
+                <h2>TO-DO LIST</h2>
+                <div id="todo-list">
+                    <table id="todoTable">
+                        <thead>
+                            <tr>
+                                <th>Status</th>
+                                <th>Task</th>
+                                <th>Deadline Time</th>
+                                <th>Deadline Status</th>
+                                <th>Delete</th>
+                            </tr>
+                        </thead>
+                    </table>
+                </div>
+            </div>
+            <div class="done-column" id="done-column">
+                <h2>TASK DONE</h2>
+                <div id="task-done-list"></div>
+                <button id="deleteAllBtn" class="delete-all">Delete All</button>
+            </div>
+        </div>
+     </main>
+    </div>
+</body>
+
+<script src="script.js"></script>
+</html>
